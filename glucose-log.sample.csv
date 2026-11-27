@@ -1,0 +1,5 @@
+date,time_pt,reading_type,mmol_L,mg_dL,food_code,drink_code,notes
+2026-11-20,08:00,fasting,6.1,110,,,feeling good
+2026-11-20,14:00,2hr,6.4,115,1,W,
+2026-11-21,08:00,fasting,6.0,108,,,feeling good
+2026-11-21,14:00,2hr,6.2,112,3,S,

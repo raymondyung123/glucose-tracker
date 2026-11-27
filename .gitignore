@@ -1,0 +1,6 @@
+# Private data — never commit your own readings.
+glucose-log.csv
+lunch-delay.txt
+weekly-plot.png
+weekly-report-*.pdf
+__pycache__/
