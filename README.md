@@ -84,3 +84,11 @@ Leave it as `None` to skip the comparison.
 - This report is not a diagnosis or a substitute for medical advice.
   If you have symptoms of very low or very high blood sugar, seek care
   immediately.
+
+## Contributing
+
+Contributions are welcome. Fork the repo, make your change, and open a
+pull request — bug fixes, new report features, and better plots are all
+fair game. Every pull request is reviewed before it is merged.
+
+Licensed under the MIT License — see LICENSE.
