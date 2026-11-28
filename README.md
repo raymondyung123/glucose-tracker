@@ -5,6 +5,25 @@ Simply daily glucose tracker with +-0.8 tolerance analysis.
 A small script that turns a daily glucose log into a weekly PDF report
 with raw data, analysis, and a plot.
 
+## How Muse collects the data
+
+The script above only processes the log. The data collection and
+reminders run in Muse (the chat assistant), not in this repo:
+
+- **Send readings in chat.** Fasting in the morning as `F:x.x` (a bare
+  number works too), and 2 hours after lunch as
+  `2hr:x.x, food:y, drink:z`.
+- **Muse reminds you.** 8:00am for the fasting reading, an 8:10am nudge
+  if it isn't logged yet, and 2:00pm for the 2-hour reading.
+- **Lunch late?** Send `LATE: N` in advance (N = minutes). That day the
+  2:00pm reminder shifts to 2:00pm + N; the next day it is back at
+  2:00pm.
+- **Weekly report.** Every Sunday at 5:00pm Muse runs this script and
+  delivers the PDF in chat, with the raw data, analysis, and plot.
+
+Your readings log stays private — it is never committed to this repo
+(see `.gitignore`).
+
 ## Log format
 
 Keep a file named `glucose-log.csv` next to the script, with this header:
